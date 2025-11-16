@@ -13,7 +13,7 @@ export default function Signin(){
             <button onClick={()=>{
                 console.log(user)
                 console.log(pass)
-                axios.post("http://localhost:3000/api/v1/signin", {
+                axios.post("http://localhost:3000/api/signin", {
 
                  user,
                 pass
